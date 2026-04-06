@@ -1,2 +1,5 @@
-# REAL-Downloader-Releases
-Public downloads for REAL Downloader installer releases.
+# REAL Downloader Releases
+
+This repository is used only for public installer downloads.
+
+Download the latest Windows installer from the Releases section.
