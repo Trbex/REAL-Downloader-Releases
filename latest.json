@@ -1,0 +1,12 @@
+{
+  "version": "1.2.2",
+  "download_url": "https://github.com/Trbex/REAL-Downloader/releases/download/v1.2.2/REALDownloader-Setup-1.2.2.exe",
+  "sha256": "45cbc757201795aee65e47ecb289951e42ec223b7fc738667c9d5bdf7ca0f4be",
+  "required": false,
+  "notes": [
+    "Přidán automatický systém aktualizací",
+    "Aplikace umí stáhnout novou verzi přímo z update dialogu",
+    "Přidána bezpečná kontrola HTTPS a volitelný SHA-256 hash",
+    "Installer obsahuje potřebné součásti aplikace včetně ffmpeg balíčku"
+  ]
+}
